@@ -7,7 +7,7 @@
 **backpropagation**
 反向传播(B-P)，可以用来表示一种神经网络算法，例如：B-P网络。
 
-**Deep convolutional nets **
+**Deep convolutional nets**
 深层卷积网络
 
 **recurrent nets**
@@ -19,7 +19,7 @@
 **question answering**
 问答系统
 
-**deep neural networks **
+**deep neural networks**
 深层神经网络
 
 **data set**
@@ -58,22 +58,22 @@
 **General-Purpose learning procedure**
 通用学习程序
 
-**Convolutional neural networks（CNNs）**
+**Convolutional neural networks（CNNs**
 卷积神经网络
 
 **recurrent net modules**
 递归网络模块
 
-**recurrent neural networks（RNNs）**
+**recurrent neural networks（RNNs**
 递归神经网络
 
-**ReLU **
+**ReLU**
 线性修正函数
 
 **time-delay neural net**
 时滞神经网络
 
-**Graphics Processing Unit（GPU）**
+**Graphics Processing Unit（GPU**
 图形处理单元
 
 **algorithm parallelization**
